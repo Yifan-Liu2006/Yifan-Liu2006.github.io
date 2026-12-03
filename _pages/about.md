@@ -9,8 +9,8 @@ redirect_from:
 
 # Welcome to My Homepage
 
-Hi, I'm Yifan Liu, a sophomore majoring in Computer Science and Technology.
+Hi, I'm Yifan Liu, a junior majoring in Computer Science and Technology.
 
-My research interests focus on **Computer Vision** and **Large Language Model**.
+My research interests focus on **Agent** and **Large Language Model**.
 
 

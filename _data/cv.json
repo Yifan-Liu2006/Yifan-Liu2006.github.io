@@ -4,7 +4,7 @@
     "email": "24012035@muc.edu.cn",
     "phone": "19500172393",
     "website": "https://Yifan-Liu2006.github.io",
-    "summary": "Undergrad student School of Information Engineering, Minzu University of China ",
+    "summary": "Junior undergraduate student, School of Information Engineering, Minzu University of China.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -44,7 +44,16 @@
   ],
   "skills": [],
   "languages": [],
-  "interests": [],
+  "interests": [
+    {
+      "name": "Agent",
+      "keywords": []
+    },
+    {
+      "name": "Large Language Model",
+      "keywords": []
+    }
+  ],
   "references": [],
   "publications": [
   ],
@@ -53,12 +62,5 @@
   "teaching": [
   ],
   "portfolio": [
-    {
-      "name": "Portfolio item number 1",
-      "category": "portfolio",
-      "date": "",
-      "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
-    }
   ]
 }
